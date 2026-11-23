@@ -1,0 +1,100 @@
+# Changelog
+
+What changed in each release of Broadcast Mixer, newest first. It starts at 0.2.0, the first release with in-app updates.
+
+## 0.4.5 (2026-11-22)
+
+- Lead focus (experimental): the lead stands further in front of the other singers, with a vocal reverb and an echo in time with the drums set up automatically
+- Voice commands (experimental): hold Talk and say what to change, such as "Sam up a bit" or "mute the kick"
+- Help → Changelog shows what changed in each release
+- A speaker's Gate card says when Rest Unused Mics takes over from it
+- Stream Deck: a time on a key stays on one line
+
+## 0.4.4 (2026-11-22)
+
+- Duck brings the band down over a second instead of at once, so it's less sudden
+
+## 0.4.3 (2026-11-04)
+
+- Each recording keeps what the mixer did in a Mixer data folder beside the audio: settings at the start and end, the loaded template, every change with who made it and when, meters and Auto Mix's decisions ten times a second, and the service report
+
+## 0.4.2 (2026-11-01)
+
+- Go Live + Record: one hold starts recording and goes on air, beside Go Live, with Record where it was
+
+## 0.4.1 (2026-11-01)
+
+- Groups view: both rows of strips are the same height, whatever the shape of the window
+
+## 0.4.0 (2026-11-01)
+
+- Loading a template never changes the Broadcast fader, so it can't put the mix on air or take it off
+- New volunteer screen: Groups and All Channels views, a wide Broadcast strip, and processing in a popup
+- Audio is always on; Go Live and Mute take a one-second hold
+- Recording only starts by hand, and muting the broadcast ends it (an administrator can switch that off)
+- Templates an administrator saves are locked, and a default template opens automatically
+- One status light replaces the Ready check and warnings
+- Anyone can rename a channel or group: double-click its name, or right-click and choose Rename
+- Duck and Lead Emphasis are regular features; Harmony Voicing is now part of Lead
+- Each channel's processing popup says what Auto Mix adds there
+- Removed: Soundcheck, Talk on Vocal Mics, Vocal Pocket and Smooth Harshness
+- Stream Deck: the Tap key always shows the tempo
+
+## 0.3.1 (2026-10-30)
+
+- The status bar's buttons stay put when a Peak, Mono or glitch warning appears, on the Mac and the iPad page.
+- On the iPad page, pressing Auto Mix or Duck no longer shifts the top bar.
+
+## 0.3.0 (2026-10-30)
+
+- Headphones can carry the finished broadcast, in mono, or as on a phone, while nothing is soloed
+- Peak and Mono warnings beside the loudness, shown only when it matters
+- Ready?: an optional check before going live
+- Service Reports: how each service went, and what to change next week
+- Integrated loudness starts afresh at each Go Live
+- Delay: Slap and Into reverb
+- Church Setup starter: Reverb and Delay on, limiter ceiling -2 dB, singers spread, de-esser on, slower compressor attacks
+- Experimental: speech skips the Broadcast compressor, harmony voicing, automatic tempo, smooth harshness
+- Experimental: specific drum and instrument roles, Apply Role Presets (now with effect sends), rest unused vocal mics, vocal pocket, Set compressors, tone by role
+
+## 0.2.6 (2026-10-28)
+
+- Vocal rider: singers no longer get quieter when the band drops out (a cappella sections or bare breakdowns); a softer band pulls them down only gradually
+
+## 0.2.5 (2026-10-28)
+
+- Duck: a button beside Auto Mix (also on the iPad and Stream Deck) brings the band down while someone talks, and back up when pressed again; it replaces automatic speech ducking
+- Click the glitch warning in the status bar to clear it
+- The administrator PIN field is ready to type in as soon as it's asked for
+- Presets: your own presets come first, set apart from the built-in ones
+
+## 0.2.4 (2026-10-27)
+
+- Lighter meters: the app idles at a fraction of the CPU, leaving more for the audio
+
+## 0.2.3 (2026-10-27, build 67)
+
+- Experimental features, off until an administrator switches them on: speech ducking, vocal rider, lead vocal emphasis, Soundcheck Assist, band balance, pitch correction, talk on vocal mics
+- Speech ducking can take the band down only around the voice's frequencies
+- Default lead vocal
+- Auto Mix: pause all automatic mixing at once
+- Speech ducking and lead vocal keys for the Stream Deck and iPad
+- A tighter mixer layout
+- Broadcast Mixer License for releases
+
+## 0.2.3 (2026-10-25, build 54)
+
+- The EQ graph now shows what the channel sounds like: a line in the channel's colour behind the EQ curve shows its sound across the frequencies, right after the EQ, and moves as you adjust it. It works for every channel, group, effects return and the Broadcast strip.
+
+## 0.2.2 (2026-10-25)
+
+- Go Live and Mute Broadcast now fade the Broadcast fader itself, up to 0 dB or down to -∞ over 2.5 seconds, so you can see the broadcast level move.
+- The Live and Standby labels are gone from the status bar; the Broadcast fader and the Go Live / Mute Broadcast button show whether the broadcast is up.
+
+## 0.2.1 (2026-10-25)
+
+- The EQ, gate, compressor, de-esser and limiter switches now read Off when they are switched off.
+
+## 0.2.0 (2026-10-25)
+
+- First release with in-app updates.
