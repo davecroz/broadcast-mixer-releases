@@ -2,6 +2,11 @@
 
 What changed in each release of Broadcast Mixer, newest first. It starts at 0.2.0, the first release with in-app updates.
 
+## 0.4.8 (2026-11-29)
+
+- Studio speakers on Dante get their own pair of channels (Setup → Audio Devices → Studio speakers), with their own level and mute beside the headphones
+- The speakers hear the mix before Go Live too, a solo stays in the headphones, and loading a template leaves their level alone
+
 ## 0.4.7 (2026-11-29)
 
 - iPad: a big key for each singer sets who is the lead with one tap, and a second tap on them goes back to automatic
