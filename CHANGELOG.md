@@ -2,6 +2,12 @@
 
 What changed in each release of Broadcast Mixer, newest first. It starts at 0.2.0, the first release with in-app updates.
 
+## 0.4.6 (2026-11-29)
+
+- Lead focus: muting Reverb or Delay silences its reverb and echo too, and their faders set its level, so talking between songs stays dry
+- iPad: big keys beside the Broadcast strip for Lead focus, Duck, Reverb, Delay and Auto Mix, like the Stream Deck
+- Lead focus can be switched off for a while from the iPad without changing the template
+
 ## 0.4.5 (2026-11-22)
 
 - Lead focus (experimental): the lead stands further in front of the other singers, with a vocal reverb and an echo in time with the drums set up automatically
