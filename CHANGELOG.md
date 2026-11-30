@@ -2,6 +2,11 @@
 
 What changed in each release of Broadcast Mixer, newest first. It starts at 0.2.0, the first release with in-app updates.
 
+## 0.4.7 (2026-11-29)
+
+- iPad: a big key for each singer sets who is the lead with one tap, and a second tap on them goes back to automatic
+- iPad: the Auto Mix and Lead focus keys are gone; Auto Mix stays on the Mac and the Stream Deck
+
 ## 0.4.6 (2026-11-29)
 
 - Lead focus: muting Reverb or Delay silences its reverb and echo too, and their faders set its level, so talking between songs stays dry
