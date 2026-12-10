@@ -2,6 +2,12 @@
 
 What changed in each release of Broadcast Mixer, newest first. It starts at 0.2.0, the first release with in-app updates.
 
+## 0.4.9 (2026-12-09)
+
+- Switching solo from one channel to another on the Mac no longer lets the broadcast through the headphones in between
+- iPad: a channel's or group's settings (double-tap its name) have a graphical EQ like the Mac's (drag a point, pinch for width, double-tap to reset), the compressor's and gate's characters and details, and pitch correction for singers while that experiment is on
+- Mac: the headphone and speaker sliders in the top bar no longer move the window; drag empty top bar space to move it, double-click to zoom
+
 ## 0.4.8 (2026-11-29)
 
 - Studio speakers on Dante get their own pair of channels (Setup → Audio Devices → Studio speakers), with their own level and mute beside the headphones
