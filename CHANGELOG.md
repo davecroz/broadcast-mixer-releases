@@ -2,6 +2,12 @@
 
 What changed in each release of Broadcast Mixer, newest first. It starts at 0.2.0, the first release with in-app updates.
 
+## 0.4.10 (2026-12-16)
+
+- Lead vocal: any number of singers can lead at once, each turned on and off by itself from Lead in the top bar, the iPad, the Stream Deck's Lead keys or by voice
+- Turning off the last lead leaves nobody leading: all vocals equal, with nobody pushed into the background
+- The automatic lead (whoever last sang alone) and the "Starts on" setting are gone; a template's leads are where a service starts
+
 ## 0.4.9 (2026-12-09)
 
 - Switching solo from one channel to another on the Mac no longer lets the broadcast through the headphones in between
