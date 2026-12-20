@@ -2,6 +2,10 @@
 
 What changed in each release of Broadcast Mixer, newest first. It starts at 0.2.0, the first release with in-app updates.
 
+## 0.4.11 (2026-12-20)
+
+- After an update, the Stream Deck plugin that comes with it is offered the first time the app runs off air, without unlocking: accept Stream Deck's prompt to replace the old one. Before, only an unlocked screen showed the offer, so the plugin could fall behind the app
+
 ## 0.4.10 (2026-12-16)
 
 - Lead vocal: any number of singers can lead at once, each turned on and off by itself from Lead in the top bar, the iPad, the Stream Deck's Lead keys or by voice
