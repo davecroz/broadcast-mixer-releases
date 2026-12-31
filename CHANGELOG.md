@@ -2,6 +2,10 @@
 
 What changed in each release of Broadcast Mixer, newest first. It starts at 0.2.0, the first release with in-app updates.
 
+## 0.4.13 (2026-12-30)
+
+- File → Remix a Recording… makes a recording's broadcast mix again from its tracks, at any length, for when the mix is missing or silent because the broadcast was muted. It uses the settings saved with the recording and repeats the fader moves, mutes and Duck made during it; the original files stay as they are
+
 ## 0.4.12 (2026-12-20)
 
 - Duck is gentler: the band comes down over a second and a half and back up over two and a half seconds (was one and one and a half)
