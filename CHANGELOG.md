@@ -2,6 +2,14 @@
 
 What changed in each release of Broadcast Mixer, newest first. It starts at 0.2.0, the first release with in-app updates.
 
+## 0.4.14 (2026-12-30)
+
+- Recordings keep the finished mix whether or not the broadcast is live: the same mix the studio speakers play, at full level. Before, a recording made with the broadcast muted had a silent mix
+- Going live no longer makes the studio speakers and headphones drop out and fade back in. Go Live, Mute and the Broadcast fader now change only the broadcast
+- While the broadcast fades, FADING IN or FADING OUT shows in ON AIR's place, filling or draining with the fade; the Stream Deck's Go Live key shows it too
+- Muting the broadcast still ends a recording, and the recorded mix fades out with the broadcast
+- Test files play whole, at any length (they stopped at 90 seconds)
+
 ## 0.4.13 (2026-12-30)
 
 - File → Remix a Recording… makes a recording's broadcast mix again from its tracks, at any length, for when the mix is missing or silent because the broadcast was muted. It uses the settings saved with the recording and repeats the fader moves, mutes and Duck made during it; the original files stay as they are
